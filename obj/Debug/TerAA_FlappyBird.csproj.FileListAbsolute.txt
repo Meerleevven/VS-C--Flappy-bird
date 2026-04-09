@@ -1,0 +1,11 @@
+C:\Users\Dell\OneDrive - ROC Ter AA\Documenten\Visual Studio 2022\Templates\ProjectTemplates\C#\TerAA-2\TerAA_FlappyBird\bin\Debug\TerAA_FlappyBird.exe.config
+C:\Users\Dell\OneDrive - ROC Ter AA\Documenten\Visual Studio 2022\Templates\ProjectTemplates\C#\TerAA-2\TerAA_FlappyBird\bin\Debug\TerAA_FlappyBird.exe
+C:\Users\Dell\OneDrive - ROC Ter AA\Documenten\Visual Studio 2022\Templates\ProjectTemplates\C#\TerAA-2\TerAA_FlappyBird\bin\Debug\TerAA_FlappyBird.pdb
+C:\Users\Dell\OneDrive - ROC Ter AA\Documenten\Visual Studio 2022\Templates\ProjectTemplates\C#\TerAA-2\TerAA_FlappyBird\obj\Debug\TerAA_FlappyBird.csproj.AssemblyReference.cache
+C:\Users\Dell\OneDrive - ROC Ter AA\Documenten\Visual Studio 2022\Templates\ProjectTemplates\C#\TerAA-2\TerAA_FlappyBird\obj\Debug\TerAA_FlappyBird.Form1.resources
+C:\Users\Dell\OneDrive - ROC Ter AA\Documenten\Visual Studio 2022\Templates\ProjectTemplates\C#\TerAA-2\TerAA_FlappyBird\obj\Debug\TerAA_FlappyBird.Properties.Resources.resources
+C:\Users\Dell\OneDrive - ROC Ter AA\Documenten\Visual Studio 2022\Templates\ProjectTemplates\C#\TerAA-2\TerAA_FlappyBird\obj\Debug\TerAA_FlappyBird.csproj.GenerateResource.cache
+C:\Users\Dell\OneDrive - ROC Ter AA\Documenten\Visual Studio 2022\Templates\ProjectTemplates\C#\TerAA-2\TerAA_FlappyBird\obj\Debug\TerAA_FlappyBird.csproj.CoreCompileInputs.cache
+C:\Users\Dell\OneDrive - ROC Ter AA\Documenten\Visual Studio 2022\Templates\ProjectTemplates\C#\TerAA-2\TerAA_FlappyBird\obj\Debug\TerAA_FlappyBird.exe
+C:\Users\Dell\OneDrive - ROC Ter AA\Documenten\Visual Studio 2022\Templates\ProjectTemplates\C#\TerAA-2\TerAA_FlappyBird\obj\Debug\TerAA_FlappyBird.pdb
+C:\Users\Dell\OneDrive - ROC Ter AA\Documenten\Visual Studio 2022\Templates\ProjectTemplates\C#\TerAA-2\TerAA_FlappyBird\obj\Debug\TerAA_FlappyBird.exe.config
